@@ -1,0 +1,37 @@
+{
+  "backgroundGradientRotationAngle": 0,
+  "serverRowBackgroundColor": "#F2F2F2FF",
+  "subsHeaderColor": "#EAEAEAFF",
+  "profileWebPageIconColor": "#000000FF",
+  "selectedServerRowColor": "#D9D9D9FF",
+  "disclosureSubHeaderTextColor": "#5E5E5EFF",
+  "buttonTextColor": "#FFFFFFFF",
+  "buttonTimerColor": "#FFFFFFFF",
+  "subscriptionInfoBackgroundColor": "#F5F5F5FF",
+  "backgroundColors": [
+    "#FFFFFFFF",
+    "#FFFFFFFF",
+    "#FFFFFFFF"
+  ],
+  "disclosureHeaderTextColor": "#000000FF",
+  "backgroundGradientColorIntensity": 0,
+  "additionalOptionsButtonColor": "#000000FF",
+  "buttonImageType": "light",
+  "serverRowSubTitleTextColor": "#5E5E5EFF",
+  "supportIconColor": "#000000FF",
+  "topBarButtonsColor": "#000000FF",
+  "subscriptionTrafficBackgroundColor": "#E2E2E2FF",
+  "subHeaderButtonColor": "#000000FF",
+  "buttonColor": "#000000FF",
+  "powerIconColor": "#FFFFFFFF",
+  "subscriptionInfoTextColor": "#000000FF",
+  "serverRowTitleTextColor": "#000000FF",
+  "settingsControlsTintColor": "#1A1A1AFF",
+  "backgroundImageType": "system",
+  "elipseColors": [
+    "#00000000",
+    "#00000000",
+    "#00000000"
+  ],
+  "serverRowChevronColor": "#6E6E6EFF"
+}
